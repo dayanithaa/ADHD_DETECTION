@@ -189,3 +189,54 @@ data/
 1. **Change Detection & Emotion Naming Visual Assets:** Because neither paper publishes raw image files, fixed documented PNG stimulus sets are bundled and logged by ID. Drop-in `manifest.json` loaders in `stimuli/change_detection/` and `stimuli/emotion_naming/` allow swapping in clinical/licensed photographic sets without modifying application code.
 2. **Stroop Language & Trial Count:** Words are rendered in English (`RED`, `BLUE`, `GREEN`, `YELLOW`) using `'Malgun Gothic', 'Segoe UI', sans-serif`, and both reported trial-count interpretations (`100` vs. `40`) are selectable before each session.
 3. **Webcam Verification Mode:** A clearly labeled opt-in *Synthetic Test Camera* checkbox is available strictly for headless/no-webcam software testing and is explicitly recorded as `"camera_mode": "virtual_test"` in `recording_metadata.json`. Real participant sessions default to `"camera_mode": "webcam"`.
+
+---
+
+# Phase 2: Eye-Tracking and Facial Emotion Feature Extraction Pipeline
+
+Phase 2 converts Phase 1 participant recordings into clean, reproducible, participant-level feature datasets following `ADHD_ML_Research_Brief_Expanded_Methodology.docx` (Sections 8–16). **No multimodal fusion, model training, or ADHD classification is implemented in Phase 2.**
+
+## 6. Phase 2 Installation, Model Setup & Run Commands
+
+```powershell
+# 1. Install Phase 1 + Phase 2 dependencies (MediaPipe, OpenCV, PyTorch, SciPy, Pandas)
+python -m pip install -r requirements.txt
+
+# 2. Download official MediaPipe Face Landmarker & Toisoul et al. (2021) EmoNet (emonet_8.pth)
+python scripts/setup_phase2_models.py
+
+# 3. Download official OpenFace 2.2.0 (Win x64) + CEN patch-expert models into tools/openface/
+python scripts/setup_openface.py
+
+# 4. Run Phase 2 on any participant session (auto-discovers tools/openface/FeatureExtraction.exe)
+python scripts/run_phase2.py --participant P001
+# Optional custom OpenFace binary override:
+python scripts/run_phase2.py --participant P001 --openface-bin "C:\path\to\OpenFace\FeatureExtraction.exe"
+
+# 5. Run Phase 2 formula & model unit tests
+python -m pytest -v tests/test_phase2_features.py
+
+# 6. Run live OpenFace + MediaPipe + EmoNet end-to-end verification on real human face videos
+python scripts/run_live_openface_session.py
+```
+
+## 7. Phase 2 Model Inspection & Output Schema
+
+| Component | Exact Version / Checkpoint | Verified Output Schema & Role |
+|---|---|---|
+| **MediaPipe Face Landmarker** | `mediapipe` Tasks API + `models/face_landmarker.task` (float16) | 478 3D face + iris landmarks, 52 blendshapes, 4×4 facial transformation matrix (pitch/yaw/roll), EAR blink check, face bounding box. **Used strictly for face geometry, cropping, and QC—NEVER treated as calibrated screen gaze.** |
+| **OpenFace 2.x** | Configurable CLI (`--openface-bin` / `OPENFACE_BIN`) or `openface/<task_id>.csv` | `gaze_0_x/y/z`, `gaze_1_x/y/z`, `gaze_angle_x/y`, head pose (`pose_T*/R*`), `confidence`, `success`, `AU*_r/c`. Invalid frames (`success == 0` or `confidence < 0.70`) remain `NaN`. Calibrated to screen px & visual-angle degrees via Leave-One-Target-Out (LOTO) validated regression. |
+| **EmoNet** | Toisoul et al. (2021) `face-analysis/emonet` (`models/emonet/emonet_8.pth`) | 256×256 RGB `[0, 1]` face crops → raw unnormalized **logits** (length 8) converted via `torch.softmax(logits, dim=1)` into `{neutral, happiness, sadness, surprise, fear, disgust, anger, contempt}` + continuous `valence` & `arousal` clamped to `[-1, 1]`. Model substitution for Azevedo et al. (2026) HSE-AffectNet. |
+
+## 8. Phase 2 Output Files
+
+Written per session into `data/<participant_id>/<session_id>/phase2_features/`:
+
+- `frame_level_features.csv`: Per-frame synchronized MediaPipe geometry, OpenFace raw + calibrated gaze, EmoNet probabilities/label/valence/arousal, and validity flags.
+- `fixation_events.csv`: Detector-separated fixation events (`yoo_spatial_clustering_inspired`, `azevedo_ivt`, or `wiebe_nystrom_holmqvist`) with start/end timestamps, duration, mean gaze position, AOI, and explicit parameters.
+- `saccade_events.csv`: Detector-separated saccade events with start/end timestamps, duration, angular displacement (`θ = arccos(u_start · u_end) × 180/π`), and peak angular velocity where supported.
+- `trial_level_features.csv`: Task-mapped trial-level features keeping Tasks 1–5 (Yoo) and Tasks 6–7 (Azevedo) cleanly separated.
+- `participant_level_features.csv`: Trial-level means & SDs per task/condition/AOI/emotion + missing-data indicators + feature provenance.
+- `feature_extraction_report.csv`: Complete mathematical formula, source paper, detector, input model, evidence status, missing parameters, replication status, and deviations for every included and excluded feature.
+- `quality_control_report.json`: Full audit across all 12 Section 10 data-quality checks.
+

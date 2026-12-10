@@ -1,0 +1,241 @@
+{
+  "participant_id": "TEST_P003_LIVE_OPENFACE",
+  "session_id": "S_LIVE_OPENFACE",
+  "overall_passed_checks": 8,
+  "total_checks": 12,
+  "model_status": {
+    "mediapipe_available": true,
+    "mediapipe_reason": "",
+    "openface_available": true,
+    "openface_binary": "C:\\Users\\dayan\\OneDrive\\Desktop\\ADHD\\ADHD_DETECTION\\tools\\openface\\FeatureExtraction.exe",
+    "openface_reason": "",
+    "emonet_available": true,
+    "emonet_schema": {
+      "model_name": "Toisoul_et_al_2021_EmoNet_8",
+      "checkpoint": "C:\\Users\\dayan\\OneDrive\\Desktop\\ADHD\\ADHD_DETECTION\\models\\emonet\\emonet_8.pth",
+      "classes": {
+        "0": "neutral",
+        "1": "happiness",
+        "2": "sadness",
+        "3": "surprise",
+        "4": "fear",
+        "5": "disgust",
+        "6": "anger",
+        "7": "contempt"
+      },
+      "raw_output_type": "logits",
+      "probability_conversion": "torch.softmax(logits, dim=1)",
+      "supports_valence_arousal": true,
+      "input_size": [
+        256,
+        256
+      ],
+      "input_normalization": "RGB float32 in [0.0, 1.0]",
+      "substitution_note": "Model substitution for Azevedo et al. (2026) HSE-AffectNet; not an identical checkpoint."
+    },
+    "emonet_reason": ""
+  },
+  "checks": {
+    "1_missing_video_frames": {
+      "passed": true,
+      "missing_inputs": [],
+      "flagged_tasks": []
+    },
+    "2_missing_timestamps": {
+      "passed": true,
+      "missing_timestamp_rows": 0,
+      "non_monotonic_tasks": []
+    },
+    "3_invalid_face_tracking": {
+      "passed": true,
+      "total_frames": 645,
+      "valid_face_frames": 645,
+      "invalid_face_frames": 0,
+      "valid_face_ratio": 1.0
+    },
+    "4_invalid_gaze_tracking": {
+      "passed": false,
+      "openface_available": true,
+      "valid_gaze_frames": 0,
+      "invalid_gaze_frames": 645,
+      "valid_gaze_ratio": 0.0
+    },
+    "5_failed_calibration": {
+      "passed": false,
+      "calibration_summary": {
+        "is_valid": false,
+        "reason": "Calibration LOTO RMSE (776.7 px) exceeds threshold (180.0 px).",
+        "model_type": "ridge_linear_openface_gaze",
+        "screen_w": 1920.0,
+        "screen_h": 1080.0,
+        "n_targets_used": 5,
+        "n_frames_used": 91,
+        "train_rmse_px": 512.835,
+        "loto_cv_rmse_px": 776.728,
+        "loto_cv_rmse_deg": 13.058,
+        "per_target_errors_px": {
+          "C": 112.271,
+          "TL": 916.191,
+          "TR": 479.266,
+          "BL": 505.483,
+          "BR": 1202.437
+        }
+      }
+    },
+    "6_insufficient_valid_observation_time": {
+      "passed": false,
+      "flagged_trial_count": 233,
+      "sample_flagged_trials": [
+        "prosaccade:PS_02",
+        "prosaccade:PS_03",
+        "prosaccade:PS_04",
+        "prosaccade:PS_05",
+        "prosaccade:PS_06",
+        "prosaccade:PS_07",
+        "prosaccade:PS_08",
+        "prosaccade:PS_09",
+        "prosaccade:PS_10",
+        "prosaccade:PS_11",
+        "prosaccade:PS_12",
+        "prosaccade:PS_13",
+        "prosaccade:PS_14",
+        "prosaccade:PS_15",
+        "prosaccade:PS_16",
+        "prosaccade:PS_17",
+        "prosaccade:PS_18",
+        "prosaccade:PS_19",
+        "prosaccade:PS_20",
+        "prosaccade:PS_21"
+      ]
+    },
+    "7_invalid_fixation_durations": {
+      "passed": true,
+      "total_fixations": 0,
+      "invalid_fixation_count": 0
+    },
+    "8_invalid_saccade_durations": {
+      "passed": true,
+      "total_saccades": 0,
+      "invalid_saccade_count": 0
+    },
+    "9_zero_denominators": {
+      "passed": false,
+      "zero_denominator_count": 10,
+      "flagged_trials": [
+        "emotion_naming:EM_TRIAL_01",
+        "emotion_naming:EM_TRIAL_02",
+        "emotion_naming:EM_TRIAL_03",
+        "emotion_naming:EM_TRIAL_04",
+        "emotion_naming:EM_TRIAL_05",
+        "emotion_naming:EM_TRIAL_06",
+        "emotion_naming:EM_TRIAL_07",
+        "emotion_naming:EM_TRIAL_08",
+        "emotion_naming:EM_TRIAL_09",
+        "emotion_naming:EM_TRIAL_10"
+      ],
+      "handling": "Explicitly preserved as NaN; never silently divided by zero or imputed."
+    },
+    "10_missing_emotion_predictions": {
+      "passed": true,
+      "emonet_available": true,
+      "evaluated_tasks": [
+        "rapid_naming",
+        "emotion_naming"
+      ],
+      "valid_face_frames_in_scope": 150,
+      "valid_emonet_frames": 150,
+      "missing_emotion_frames_on_valid_faces": 0
+    },
+    "11_incorrect_task_trial_assignments": {
+      "passed": true,
+      "invalid_task_id_rows": 0,
+      "inter_trial_frames_count": 16
+    },
+    "12_unsynchronized_event_logs": {
+      "passed": true,
+      "unsynchronized_tasks": [],
+      "per_task_sync": {
+        "calibration": {
+          "task_id": "calibration",
+          "decoded_video_frames": 120,
+          "logged_frame_timestamps": 120,
+          "recording_start_monotonic_ms": 1000.0,
+          "recording_end_monotonic_ms": 12700.0,
+          "alignment_mode": "exact_logged_frame_timestamps",
+          "timestamp_sync_ok": true,
+          "notes": []
+        },
+        "prosaccade": {
+          "task_id": "prosaccade",
+          "decoded_video_frames": 75,
+          "logged_frame_timestamps": 75,
+          "recording_start_monotonic_ms": 13700.0,
+          "recording_end_monotonic_ms": 106700.0,
+          "alignment_mode": "exact_logged_frame_timestamps",
+          "timestamp_sync_ok": true,
+          "notes": []
+        },
+        "antisaccade": {
+          "task_id": "antisaccade",
+          "decoded_video_frames": 75,
+          "logged_frame_timestamps": 75,
+          "recording_start_monotonic_ms": 107700.0,
+          "recording_end_monotonic_ms": 347700.0,
+          "alignment_mode": "exact_logged_frame_timestamps",
+          "timestamp_sync_ok": true,
+          "notes": []
+        },
+        "memory_guided_saccade": {
+          "task_id": "memory_guided_saccade",
+          "decoded_video_frames": 75,
+          "logged_frame_timestamps": 75,
+          "recording_start_monotonic_ms": 348700.0,
+          "recording_end_monotonic_ms": 528700.0,
+          "alignment_mode": "exact_logged_frame_timestamps",
+          "timestamp_sync_ok": true,
+          "notes": []
+        },
+        "change_detection": {
+          "task_id": "change_detection",
+          "decoded_video_frames": 75,
+          "logged_frame_timestamps": 75,
+          "recording_start_monotonic_ms": 529700.0,
+          "recording_end_monotonic_ms": 657557.1,
+          "alignment_mode": "exact_logged_frame_timestamps",
+          "timestamp_sync_ok": true,
+          "notes": []
+        },
+        "stroop": {
+          "task_id": "stroop",
+          "decoded_video_frames": 75,
+          "logged_frame_timestamps": 75,
+          "recording_start_monotonic_ms": 658557.1,
+          "recording_end_monotonic_ms": 955868.5,
+          "alignment_mode": "exact_logged_frame_timestamps",
+          "timestamp_sync_ok": true,
+          "notes": []
+        },
+        "rapid_naming": {
+          "task_id": "rapid_naming",
+          "decoded_video_frames": 75,
+          "logged_frame_timestamps": 75,
+          "recording_start_monotonic_ms": 956868.5,
+          "recording_end_monotonic_ms": 985395.7,
+          "alignment_mode": "exact_logged_frame_timestamps",
+          "timestamp_sync_ok": true,
+          "notes": []
+        },
+        "emotion_naming": {
+          "task_id": "emotion_naming",
+          "decoded_video_frames": 75,
+          "logged_frame_timestamps": 75,
+          "recording_start_monotonic_ms": 986395.7,
+          "recording_end_monotonic_ms": 1017786.8,
+          "alignment_mode": "exact_logged_frame_timestamps",
+          "timestamp_sync_ok": true,
+          "notes": []
+        }
+      }
+    }
+  }
+}

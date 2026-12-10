@@ -1,0 +1,10 @@
+Input:C:\Users\dayan\OneDrive\Desktop\ADHD\ADHD_DETECTION\data\TEST_P003_LIVE_OPENFACE\S_LIVE_OPENFACE\videos\antisaccade.mp4
+Input full path:C:\Users\dayan\OneDrive\Desktop\ADHD\ADHD_DETECTION\data\TEST_P003_LIVE_OPENFACE\S_LIVE_OPENFACE\videos\antisaccade.mp4
+Camera parameters:500,500,320,240
+Output csv:antisaccade.csv
+Gaze: 1
+AUs: 1
+Landmarks 2D: 1
+Landmarks 3D: 1
+Pose: 1
+Shape parameters: 0

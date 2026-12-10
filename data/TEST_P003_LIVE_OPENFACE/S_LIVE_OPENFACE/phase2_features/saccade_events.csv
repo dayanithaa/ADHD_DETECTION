@@ -1,0 +1,1 @@
+participant_id,task_id,trial_id,detector_name,start_timestamp_ms,end_timestamp_ms,duration_ms,angular_displacement_deg,peak_angular_velocity_deg_s,validity_status

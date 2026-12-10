@@ -1,0 +1,1 @@
+participant_id,task_id,trial_id,detector_name,start_timestamp_ms,end_timestamp_ms,duration_ms,mean_x_px,mean_y_px,mean_x_deg,mean_y_deg,n_samples,aoi,validity_status,implementation_params
