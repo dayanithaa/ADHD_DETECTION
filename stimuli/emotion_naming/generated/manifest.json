@@ -1,0 +1,471 @@
+{
+  "source": "bundled_documented_v1",
+  "note": "Fixed documented 4-identity x 5-emotion Ekman facial expression set. To use a licensed human photo dataset (e.g., KDEF, NimStim, AffectNet), place images and manifest.json in stimuli/emotion_naming/.",
+  "emotion_categories": [
+    "happiness",
+    "sadness",
+    "anger",
+    "fear",
+    "surprise"
+  ],
+  "practice_trials": [
+    {
+      "trial_id": "EM_PRAC_01",
+      "is_practice": true,
+      "target_emotion": "fear",
+      "prompt_text": "Select the face showing FEAR",
+      "correct_quadrant": "bottom_right",
+      "correct_image_id": "ID03_fear",
+      "faces": [
+        {
+          "image_id": "ID04_happiness",
+          "identity_id": "ID04",
+          "stimulus_emotion": "happiness",
+          "image_url": "/stimuli/emotion_naming/generated/ID04_happiness.png",
+          "quadrant": "top_left"
+        },
+        {
+          "image_id": "ID01_sadness",
+          "identity_id": "ID01",
+          "stimulus_emotion": "sadness",
+          "image_url": "/stimuli/emotion_naming/generated/ID01_sadness.png",
+          "quadrant": "top_right"
+        },
+        {
+          "image_id": "ID02_surprise",
+          "identity_id": "ID02",
+          "stimulus_emotion": "surprise",
+          "image_url": "/stimuli/emotion_naming/generated/ID02_surprise.png",
+          "quadrant": "bottom_left"
+        },
+        {
+          "image_id": "ID03_fear",
+          "identity_id": "ID03",
+          "stimulus_emotion": "fear",
+          "image_url": "/stimuli/emotion_naming/generated/ID03_fear.png",
+          "quadrant": "bottom_right"
+        }
+      ]
+    },
+    {
+      "trial_id": "EM_PRAC_02",
+      "is_practice": true,
+      "target_emotion": "sadness",
+      "prompt_text": "Select the face showing SADNESS",
+      "correct_quadrant": "bottom_right",
+      "correct_image_id": "ID02_sadness",
+      "faces": [
+        {
+          "image_id": "ID01_anger",
+          "identity_id": "ID01",
+          "stimulus_emotion": "anger",
+          "image_url": "/stimuli/emotion_naming/generated/ID01_anger.png",
+          "quadrant": "top_left"
+        },
+        {
+          "image_id": "ID04_fear",
+          "identity_id": "ID04",
+          "stimulus_emotion": "fear",
+          "image_url": "/stimuli/emotion_naming/generated/ID04_fear.png",
+          "quadrant": "top_right"
+        },
+        {
+          "image_id": "ID03_surprise",
+          "identity_id": "ID03",
+          "stimulus_emotion": "surprise",
+          "image_url": "/stimuli/emotion_naming/generated/ID03_surprise.png",
+          "quadrant": "bottom_left"
+        },
+        {
+          "image_id": "ID02_sadness",
+          "identity_id": "ID02",
+          "stimulus_emotion": "sadness",
+          "image_url": "/stimuli/emotion_naming/generated/ID02_sadness.png",
+          "quadrant": "bottom_right"
+        }
+      ]
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "EM_TRIAL_01",
+      "is_practice": false,
+      "target_emotion": "sadness",
+      "prompt_text": "Select the face showing SADNESS",
+      "correct_quadrant": "bottom_right",
+      "correct_image_id": "ID03_sadness",
+      "faces": [
+        {
+          "image_id": "ID01_surprise",
+          "identity_id": "ID01",
+          "stimulus_emotion": "surprise",
+          "image_url": "/stimuli/emotion_naming/generated/ID01_surprise.png",
+          "quadrant": "top_left"
+        },
+        {
+          "image_id": "ID02_fear",
+          "identity_id": "ID02",
+          "stimulus_emotion": "fear",
+          "image_url": "/stimuli/emotion_naming/generated/ID02_fear.png",
+          "quadrant": "top_right"
+        },
+        {
+          "image_id": "ID04_anger",
+          "identity_id": "ID04",
+          "stimulus_emotion": "anger",
+          "image_url": "/stimuli/emotion_naming/generated/ID04_anger.png",
+          "quadrant": "bottom_left"
+        },
+        {
+          "image_id": "ID03_sadness",
+          "identity_id": "ID03",
+          "stimulus_emotion": "sadness",
+          "image_url": "/stimuli/emotion_naming/generated/ID03_sadness.png",
+          "quadrant": "bottom_right"
+        }
+      ]
+    },
+    {
+      "trial_id": "EM_TRIAL_02",
+      "is_practice": false,
+      "target_emotion": "surprise",
+      "prompt_text": "Select the face showing SURPRISE",
+      "correct_quadrant": "bottom_right",
+      "correct_image_id": "ID03_surprise",
+      "faces": [
+        {
+          "image_id": "ID02_fear",
+          "identity_id": "ID02",
+          "stimulus_emotion": "fear",
+          "image_url": "/stimuli/emotion_naming/generated/ID02_fear.png",
+          "quadrant": "top_left"
+        },
+        {
+          "image_id": "ID01_happiness",
+          "identity_id": "ID01",
+          "stimulus_emotion": "happiness",
+          "image_url": "/stimuli/emotion_naming/generated/ID01_happiness.png",
+          "quadrant": "top_right"
+        },
+        {
+          "image_id": "ID04_anger",
+          "identity_id": "ID04",
+          "stimulus_emotion": "anger",
+          "image_url": "/stimuli/emotion_naming/generated/ID04_anger.png",
+          "quadrant": "bottom_left"
+        },
+        {
+          "image_id": "ID03_surprise",
+          "identity_id": "ID03",
+          "stimulus_emotion": "surprise",
+          "image_url": "/stimuli/emotion_naming/generated/ID03_surprise.png",
+          "quadrant": "bottom_right"
+        }
+      ]
+    },
+    {
+      "trial_id": "EM_TRIAL_03",
+      "is_practice": false,
+      "target_emotion": "happiness",
+      "prompt_text": "Select the face showing HAPPINESS",
+      "correct_quadrant": "bottom_right",
+      "correct_image_id": "ID01_happiness",
+      "faces": [
+        {
+          "image_id": "ID03_surprise",
+          "identity_id": "ID03",
+          "stimulus_emotion": "surprise",
+          "image_url": "/stimuli/emotion_naming/generated/ID03_surprise.png",
+          "quadrant": "top_left"
+        },
+        {
+          "image_id": "ID04_sadness",
+          "identity_id": "ID04",
+          "stimulus_emotion": "sadness",
+          "image_url": "/stimuli/emotion_naming/generated/ID04_sadness.png",
+          "quadrant": "top_right"
+        },
+        {
+          "image_id": "ID02_fear",
+          "identity_id": "ID02",
+          "stimulus_emotion": "fear",
+          "image_url": "/stimuli/emotion_naming/generated/ID02_fear.png",
+          "quadrant": "bottom_left"
+        },
+        {
+          "image_id": "ID01_happiness",
+          "identity_id": "ID01",
+          "stimulus_emotion": "happiness",
+          "image_url": "/stimuli/emotion_naming/generated/ID01_happiness.png",
+          "quadrant": "bottom_right"
+        }
+      ]
+    },
+    {
+      "trial_id": "EM_TRIAL_04",
+      "is_practice": false,
+      "target_emotion": "anger",
+      "prompt_text": "Select the face showing ANGER",
+      "correct_quadrant": "top_right",
+      "correct_image_id": "ID03_anger",
+      "faces": [
+        {
+          "image_id": "ID01_fear",
+          "identity_id": "ID01",
+          "stimulus_emotion": "fear",
+          "image_url": "/stimuli/emotion_naming/generated/ID01_fear.png",
+          "quadrant": "top_left"
+        },
+        {
+          "image_id": "ID03_anger",
+          "identity_id": "ID03",
+          "stimulus_emotion": "anger",
+          "image_url": "/stimuli/emotion_naming/generated/ID03_anger.png",
+          "quadrant": "top_right"
+        },
+        {
+          "image_id": "ID02_sadness",
+          "identity_id": "ID02",
+          "stimulus_emotion": "sadness",
+          "image_url": "/stimuli/emotion_naming/generated/ID02_sadness.png",
+          "quadrant": "bottom_left"
+        },
+        {
+          "image_id": "ID04_happiness",
+          "identity_id": "ID04",
+          "stimulus_emotion": "happiness",
+          "image_url": "/stimuli/emotion_naming/generated/ID04_happiness.png",
+          "quadrant": "bottom_right"
+        }
+      ]
+    },
+    {
+      "trial_id": "EM_TRIAL_05",
+      "is_practice": false,
+      "target_emotion": "fear",
+      "prompt_text": "Select the face showing FEAR",
+      "correct_quadrant": "top_left",
+      "correct_image_id": "ID04_fear",
+      "faces": [
+        {
+          "image_id": "ID04_fear",
+          "identity_id": "ID04",
+          "stimulus_emotion": "fear",
+          "image_url": "/stimuli/emotion_naming/generated/ID04_fear.png",
+          "quadrant": "top_left"
+        },
+        {
+          "image_id": "ID02_happiness",
+          "identity_id": "ID02",
+          "stimulus_emotion": "happiness",
+          "image_url": "/stimuli/emotion_naming/generated/ID02_happiness.png",
+          "quadrant": "top_right"
+        },
+        {
+          "image_id": "ID01_sadness",
+          "identity_id": "ID01",
+          "stimulus_emotion": "sadness",
+          "image_url": "/stimuli/emotion_naming/generated/ID01_sadness.png",
+          "quadrant": "bottom_left"
+        },
+        {
+          "image_id": "ID03_anger",
+          "identity_id": "ID03",
+          "stimulus_emotion": "anger",
+          "image_url": "/stimuli/emotion_naming/generated/ID03_anger.png",
+          "quadrant": "bottom_right"
+        }
+      ]
+    },
+    {
+      "trial_id": "EM_TRIAL_06",
+      "is_practice": false,
+      "target_emotion": "happiness",
+      "prompt_text": "Select the face showing HAPPINESS",
+      "correct_quadrant": "top_right",
+      "correct_image_id": "ID02_happiness",
+      "faces": [
+        {
+          "image_id": "ID04_sadness",
+          "identity_id": "ID04",
+          "stimulus_emotion": "sadness",
+          "image_url": "/stimuli/emotion_naming/generated/ID04_sadness.png",
+          "quadrant": "top_left"
+        },
+        {
+          "image_id": "ID02_happiness",
+          "identity_id": "ID02",
+          "stimulus_emotion": "happiness",
+          "image_url": "/stimuli/emotion_naming/generated/ID02_happiness.png",
+          "quadrant": "top_right"
+        },
+        {
+          "image_id": "ID03_fear",
+          "identity_id": "ID03",
+          "stimulus_emotion": "fear",
+          "image_url": "/stimuli/emotion_naming/generated/ID03_fear.png",
+          "quadrant": "bottom_left"
+        },
+        {
+          "image_id": "ID01_surprise",
+          "identity_id": "ID01",
+          "stimulus_emotion": "surprise",
+          "image_url": "/stimuli/emotion_naming/generated/ID01_surprise.png",
+          "quadrant": "bottom_right"
+        }
+      ]
+    },
+    {
+      "trial_id": "EM_TRIAL_07",
+      "is_practice": false,
+      "target_emotion": "fear",
+      "prompt_text": "Select the face showing FEAR",
+      "correct_quadrant": "top_right",
+      "correct_image_id": "ID02_fear",
+      "faces": [
+        {
+          "image_id": "ID01_surprise",
+          "identity_id": "ID01",
+          "stimulus_emotion": "surprise",
+          "image_url": "/stimuli/emotion_naming/generated/ID01_surprise.png",
+          "quadrant": "top_left"
+        },
+        {
+          "image_id": "ID02_fear",
+          "identity_id": "ID02",
+          "stimulus_emotion": "fear",
+          "image_url": "/stimuli/emotion_naming/generated/ID02_fear.png",
+          "quadrant": "top_right"
+        },
+        {
+          "image_id": "ID03_anger",
+          "identity_id": "ID03",
+          "stimulus_emotion": "anger",
+          "image_url": "/stimuli/emotion_naming/generated/ID03_anger.png",
+          "quadrant": "bottom_left"
+        },
+        {
+          "image_id": "ID04_sadness",
+          "identity_id": "ID04",
+          "stimulus_emotion": "sadness",
+          "image_url": "/stimuli/emotion_naming/generated/ID04_sadness.png",
+          "quadrant": "bottom_right"
+        }
+      ]
+    },
+    {
+      "trial_id": "EM_TRIAL_08",
+      "is_practice": false,
+      "target_emotion": "surprise",
+      "prompt_text": "Select the face showing SURPRISE",
+      "correct_quadrant": "top_left",
+      "correct_image_id": "ID04_surprise",
+      "faces": [
+        {
+          "image_id": "ID04_surprise",
+          "identity_id": "ID04",
+          "stimulus_emotion": "surprise",
+          "image_url": "/stimuli/emotion_naming/generated/ID04_surprise.png",
+          "quadrant": "top_left"
+        },
+        {
+          "image_id": "ID01_anger",
+          "identity_id": "ID01",
+          "stimulus_emotion": "anger",
+          "image_url": "/stimuli/emotion_naming/generated/ID01_anger.png",
+          "quadrant": "top_right"
+        },
+        {
+          "image_id": "ID02_happiness",
+          "identity_id": "ID02",
+          "stimulus_emotion": "happiness",
+          "image_url": "/stimuli/emotion_naming/generated/ID02_happiness.png",
+          "quadrant": "bottom_left"
+        },
+        {
+          "image_id": "ID03_sadness",
+          "identity_id": "ID03",
+          "stimulus_emotion": "sadness",
+          "image_url": "/stimuli/emotion_naming/generated/ID03_sadness.png",
+          "quadrant": "bottom_right"
+        }
+      ]
+    },
+    {
+      "trial_id": "EM_TRIAL_09",
+      "is_practice": false,
+      "target_emotion": "anger",
+      "prompt_text": "Select the face showing ANGER",
+      "correct_quadrant": "bottom_left",
+      "correct_image_id": "ID03_anger",
+      "faces": [
+        {
+          "image_id": "ID01_fear",
+          "identity_id": "ID01",
+          "stimulus_emotion": "fear",
+          "image_url": "/stimuli/emotion_naming/generated/ID01_fear.png",
+          "quadrant": "top_left"
+        },
+        {
+          "image_id": "ID04_happiness",
+          "identity_id": "ID04",
+          "stimulus_emotion": "happiness",
+          "image_url": "/stimuli/emotion_naming/generated/ID04_happiness.png",
+          "quadrant": "top_right"
+        },
+        {
+          "image_id": "ID03_anger",
+          "identity_id": "ID03",
+          "stimulus_emotion": "anger",
+          "image_url": "/stimuli/emotion_naming/generated/ID03_anger.png",
+          "quadrant": "bottom_left"
+        },
+        {
+          "image_id": "ID02_surprise",
+          "identity_id": "ID02",
+          "stimulus_emotion": "surprise",
+          "image_url": "/stimuli/emotion_naming/generated/ID02_surprise.png",
+          "quadrant": "bottom_right"
+        }
+      ]
+    },
+    {
+      "trial_id": "EM_TRIAL_10",
+      "is_practice": false,
+      "target_emotion": "sadness",
+      "prompt_text": "Select the face showing SADNESS",
+      "correct_quadrant": "top_right",
+      "correct_image_id": "ID03_sadness",
+      "faces": [
+        {
+          "image_id": "ID02_happiness",
+          "identity_id": "ID02",
+          "stimulus_emotion": "happiness",
+          "image_url": "/stimuli/emotion_naming/generated/ID02_happiness.png",
+          "quadrant": "top_left"
+        },
+        {
+          "image_id": "ID03_sadness",
+          "identity_id": "ID03",
+          "stimulus_emotion": "sadness",
+          "image_url": "/stimuli/emotion_naming/generated/ID03_sadness.png",
+          "quadrant": "top_right"
+        },
+        {
+          "image_id": "ID04_anger",
+          "identity_id": "ID04",
+          "stimulus_emotion": "anger",
+          "image_url": "/stimuli/emotion_naming/generated/ID04_anger.png",
+          "quadrant": "bottom_left"
+        },
+        {
+          "image_id": "ID01_surprise",
+          "identity_id": "ID01",
+          "stimulus_emotion": "surprise",
+          "image_url": "/stimuli/emotion_naming/generated/ID01_surprise.png",
+          "quadrant": "bottom_right"
+        }
+      ]
+    }
+  ]
+}

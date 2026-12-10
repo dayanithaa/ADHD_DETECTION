@@ -1,0 +1,41 @@
+{
+  "participant_id": "TEST_P001",
+  "session_id": "S_20261210_150938_571",
+  "phase": "PHASE_1_RECORDING_ONLY",
+  "status": "completed",
+  "created_utc": "2026-12-10T15:09:38.571336+00:00",
+  "updated_utc": "2026-12-10T15:09:48.026965+00:00",
+  "experimenter_notes": "Automated Phase 1 end-to-end verification session (synthetic test camera).",
+  "screen": {
+    "width": 1920,
+    "height": 1080,
+    "device_pixel_ratio": 1.0
+  },
+  "browser_user_agent": "Phase1VerificationRunner/1.0",
+  "clock_reference": {
+    "monotonic_clock_source": "browser_performance_now_ms",
+    "client_time_origin_epoch_ms": 1765370000000.0,
+    "client_session_start_monotonic_ms": 100.0,
+    "server_session_start_perf_counter_ns": 5191079660100,
+    "server_session_start_utc": "2026-12-10T15:09:38.571336+00:00",
+    "sync_samples": []
+  },
+  "camera_checklist": {
+    "eye_level": true,
+    "face_and_eyes_visible": true,
+    "consistent_lighting": true,
+    "camera_mode": "virtual_test"
+  },
+  "completed_tasks": [
+    "calibration",
+    "prosaccade",
+    "antisaccade",
+    "memory_guided_saccade",
+    "change_detection",
+    "stroop",
+    "rapid_naming",
+    "emotion_naming"
+  ],
+  "incomplete_reason": "",
+  "storage_path": "C:\\Users\\dayan\\OneDrive\\Desktop\\ADHD\\ADHD_DETECTION\\data\\TEST_P001\\S_20261210_150938_571"
+}

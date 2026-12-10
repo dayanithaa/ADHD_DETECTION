@@ -1,0 +1,356 @@
+{
+  "source": "bundled_documented_v1",
+  "note": "Fixed documented 15 pairs (+2 practice) covering color, location, and presence_absence across center/periphery. Replace by adding stimuli/change_detection/manifest.json.",
+  "practice_pairs": [
+    {
+      "pair_id": "CD_PRAC_01",
+      "is_practice": true,
+      "difference_category": "color",
+      "region": "center",
+      "image_a_url": "/stimuli/change_detection/generated/CD_PRAC_01_A.png",
+      "image_b_url": "/stimuli/change_detection/generated/CD_PRAC_01_B.png",
+      "width": 960,
+      "height": 600,
+      "target_regions": [
+        {
+          "norm_x": 0.5988,
+          "norm_y": 0.5034,
+          "radius_norm": 0.09
+        }
+      ],
+      "correct_answer": "color:diamond@0.5988,0.5034",
+      "description": "diamond color changed from purple to orange"
+    },
+    {
+      "pair_id": "CD_PRAC_02",
+      "is_practice": true,
+      "difference_category": "presence_absence",
+      "region": "periphery",
+      "image_a_url": "/stimuli/change_detection/generated/CD_PRAC_02_A.png",
+      "image_b_url": "/stimuli/change_detection/generated/CD_PRAC_02_B.png",
+      "width": 960,
+      "height": 600,
+      "target_regions": [
+        {
+          "norm_x": 0.8677,
+          "norm_y": 0.5115,
+          "radius_norm": 0.09
+        }
+      ],
+      "correct_answer": "presence_absence:mug@0.8677,0.5115",
+      "description": "mug disappeared in image B"
+    }
+  ],
+  "trial_pairs": [
+    {
+      "pair_id": "CD_01",
+      "is_practice": false,
+      "difference_category": "color",
+      "region": "center",
+      "image_a_url": "/stimuli/change_detection/generated/CD_01_A.png",
+      "image_b_url": "/stimuli/change_detection/generated/CD_01_B.png",
+      "width": 960,
+      "height": 600,
+      "target_regions": [
+        {
+          "norm_x": 0.6367,
+          "norm_y": 0.4798,
+          "radius_norm": 0.09
+        }
+      ],
+      "correct_answer": "color:mug@0.6367,0.4798",
+      "description": "mug color changed from pink to teal"
+    },
+    {
+      "pair_id": "CD_02",
+      "is_practice": false,
+      "difference_category": "location",
+      "region": "periphery",
+      "image_a_url": "/stimuli/change_detection/generated/CD_02_A.png",
+      "image_b_url": "/stimuli/change_detection/generated/CD_02_B.png",
+      "width": 960,
+      "height": 600,
+      "target_regions": [
+        {
+          "norm_x": 0.1378,
+          "norm_y": 0.4713,
+          "radius_norm": 0.09
+        },
+        {
+          "norm_x": 0.38,
+          "norm_y": 0.8,
+          "radius_norm": 0.09
+        }
+      ],
+      "correct_answer": "location:balloon@0.1378,0.4713",
+      "description": "balloon moved from (0.1378,0.4713) to (0.38,0.8)"
+    },
+    {
+      "pair_id": "CD_03",
+      "is_practice": false,
+      "difference_category": "presence_absence",
+      "region": "center",
+      "image_a_url": "/stimuli/change_detection/generated/CD_03_A.png",
+      "image_b_url": "/stimuli/change_detection/generated/CD_03_B.png",
+      "width": 960,
+      "height": 600,
+      "target_regions": [
+        {
+          "norm_x": 0.3869,
+          "norm_y": 0.475,
+          "radius_norm": 0.09
+        }
+      ],
+      "correct_answer": "presence_absence:balloon@0.3869,0.475",
+      "description": "balloon disappeared in image B"
+    },
+    {
+      "pair_id": "CD_04",
+      "is_practice": false,
+      "difference_category": "color",
+      "region": "periphery",
+      "image_a_url": "/stimuli/change_detection/generated/CD_04_A.png",
+      "image_b_url": "/stimuli/change_detection/generated/CD_04_B.png",
+      "width": 960,
+      "height": 600,
+      "target_regions": [
+        {
+          "norm_x": 0.1437,
+          "norm_y": 0.1908,
+          "radius_norm": 0.09
+        }
+      ],
+      "correct_answer": "color:tree@0.1437,0.1908",
+      "description": "tree color changed from blue to orange"
+    },
+    {
+      "pair_id": "CD_05",
+      "is_practice": false,
+      "difference_category": "location",
+      "region": "center",
+      "image_a_url": "/stimuli/change_detection/generated/CD_05_A.png",
+      "image_b_url": "/stimuli/change_detection/generated/CD_05_B.png",
+      "width": 960,
+      "height": 600,
+      "target_regions": [
+        {
+          "norm_x": 0.3967,
+          "norm_y": 0.5231,
+          "radius_norm": 0.09
+        },
+        {
+          "norm_x": 0.38,
+          "norm_y": 0.8,
+          "radius_norm": 0.09
+        }
+      ],
+      "correct_answer": "location:balloon@0.3967,0.5231",
+      "description": "balloon moved from (0.3967,0.5231) to (0.38,0.8)"
+    },
+    {
+      "pair_id": "CD_06",
+      "is_practice": false,
+      "difference_category": "presence_absence",
+      "region": "periphery",
+      "image_a_url": "/stimuli/change_detection/generated/CD_06_A.png",
+      "image_b_url": "/stimuli/change_detection/generated/CD_06_B.png",
+      "width": 960,
+      "height": 600,
+      "target_regions": [
+        {
+          "norm_x": 0.1256,
+          "norm_y": 0.7891,
+          "radius_norm": 0.09
+        }
+      ],
+      "correct_answer": "presence_absence:car@0.1256,0.7891",
+      "description": "car disappeared in image B"
+    },
+    {
+      "pair_id": "CD_07",
+      "is_practice": false,
+      "difference_category": "color",
+      "region": "center",
+      "image_a_url": "/stimuli/change_detection/generated/CD_07_A.png",
+      "image_b_url": "/stimuli/change_detection/generated/CD_07_B.png",
+      "width": 960,
+      "height": 600,
+      "target_regions": [
+        {
+          "norm_x": 0.3617,
+          "norm_y": 0.5172,
+          "radius_norm": 0.09
+        }
+      ],
+      "correct_answer": "color:house@0.3617,0.5172",
+      "description": "house color changed from purple to orange"
+    },
+    {
+      "pair_id": "CD_08",
+      "is_practice": false,
+      "difference_category": "location",
+      "region": "periphery",
+      "image_a_url": "/stimuli/change_detection/generated/CD_08_A.png",
+      "image_b_url": "/stimuli/change_detection/generated/CD_08_B.png",
+      "width": 960,
+      "height": 600,
+      "target_regions": [
+        {
+          "norm_x": 0.1282,
+          "norm_y": 0.5041,
+          "radius_norm": 0.09
+        },
+        {
+          "norm_x": 0.86,
+          "norm_y": 0.5,
+          "radius_norm": 0.09
+        }
+      ],
+      "correct_answer": "location:car@0.1282,0.5041",
+      "description": "car moved from (0.1282,0.5041) to (0.86,0.5)"
+    },
+    {
+      "pair_id": "CD_09",
+      "is_practice": false,
+      "difference_category": "presence_absence",
+      "region": "center",
+      "image_a_url": "/stimuli/change_detection/generated/CD_09_A.png",
+      "image_b_url": "/stimuli/change_detection/generated/CD_09_B.png",
+      "width": 960,
+      "height": 600,
+      "target_regions": [
+        {
+          "norm_x": 0.3829,
+          "norm_y": 0.5162,
+          "radius_norm": 0.09
+        }
+      ],
+      "correct_answer": "presence_absence:diamond@0.3829,0.5162",
+      "description": "diamond disappeared in image B"
+    },
+    {
+      "pair_id": "CD_10",
+      "is_practice": false,
+      "difference_category": "color",
+      "region": "periphery",
+      "image_a_url": "/stimuli/change_detection/generated/CD_10_A.png",
+      "image_b_url": "/stimuli/change_detection/generated/CD_10_B.png",
+      "width": 960,
+      "height": 600,
+      "target_regions": [
+        {
+          "norm_x": 0.1634,
+          "norm_y": 0.7784,
+          "radius_norm": 0.09
+        }
+      ],
+      "correct_answer": "color:tree@0.1634,0.7784",
+      "description": "tree color changed from orange to green"
+    },
+    {
+      "pair_id": "CD_11",
+      "is_practice": false,
+      "difference_category": "location",
+      "region": "center",
+      "image_a_url": "/stimuli/change_detection/generated/CD_11_A.png",
+      "image_b_url": "/stimuli/change_detection/generated/CD_11_B.png",
+      "width": 960,
+      "height": 600,
+      "target_regions": [
+        {
+          "norm_x": 0.3838,
+          "norm_y": 0.5168,
+          "radius_norm": 0.09
+        },
+        {
+          "norm_x": 0.62,
+          "norm_y": 0.8,
+          "radius_norm": 0.09
+        }
+      ],
+      "correct_answer": "location:balloon@0.3838,0.5168",
+      "description": "balloon moved from (0.3838,0.5168) to (0.62,0.8)"
+    },
+    {
+      "pair_id": "CD_12",
+      "is_practice": false,
+      "difference_category": "presence_absence",
+      "region": "periphery",
+      "image_a_url": "/stimuli/change_detection/generated/CD_12_A.png",
+      "image_b_url": "/stimuli/change_detection/generated/CD_12_B.png",
+      "width": 960,
+      "height": 600,
+      "target_regions": [
+        {
+          "norm_x": 0.134,
+          "norm_y": 0.1913,
+          "radius_norm": 0.09
+        }
+      ],
+      "correct_answer": "presence_absence:star@0.134,0.1913",
+      "description": "star disappeared in image B"
+    },
+    {
+      "pair_id": "CD_13",
+      "is_practice": false,
+      "difference_category": "color",
+      "region": "periphery",
+      "image_a_url": "/stimuli/change_detection/generated/CD_13_A.png",
+      "image_b_url": "/stimuli/change_detection/generated/CD_13_B.png",
+      "width": 960,
+      "height": 600,
+      "target_regions": [
+        {
+          "norm_x": 0.1499,
+          "norm_y": 0.2148,
+          "radius_norm": 0.09
+        }
+      ],
+      "correct_answer": "color:tree@0.1499,0.2148",
+      "description": "tree color changed from blue to orange"
+    },
+    {
+      "pair_id": "CD_14",
+      "is_practice": false,
+      "difference_category": "location",
+      "region": "periphery",
+      "image_a_url": "/stimuli/change_detection/generated/CD_14_A.png",
+      "image_b_url": "/stimuli/change_detection/generated/CD_14_B.png",
+      "width": 960,
+      "height": 600,
+      "target_regions": [
+        {
+          "norm_x": 0.3934,
+          "norm_y": 0.1874,
+          "radius_norm": 0.09
+        },
+        {
+          "norm_x": 0.62,
+          "norm_y": 0.2,
+          "radius_norm": 0.09
+        }
+      ],
+      "correct_answer": "location:book@0.3934,0.1874",
+      "description": "book moved from (0.3934,0.1874) to (0.62,0.2)"
+    },
+    {
+      "pair_id": "CD_15",
+      "is_practice": false,
+      "difference_category": "presence_absence",
+      "region": "center",
+      "image_a_url": "/stimuli/change_detection/generated/CD_15_A.png",
+      "image_b_url": "/stimuli/change_detection/generated/CD_15_B.png",
+      "width": 960,
+      "height": 600,
+      "target_regions": [
+        {
+          "norm_x": 0.6011,
+          "norm_y": 0.5108,
+          "radius_norm": 0.09
+        }
+      ],
+      "correct_answer": "presence_absence:mug@0.6011,0.5108",
+      "description": "mug disappeared in image B"
+    }
+  ]
+}

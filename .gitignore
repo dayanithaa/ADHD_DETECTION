@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+# Keep sample test session if desired; ignore additional real participant data by default
+# data/
